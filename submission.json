@@ -1,0 +1,11 @@
+{
+  "name": "bank-es-cqrs",
+  "description": "Bank Account API using CQRS and Event Sourcing",
+  "language": "Node.js",
+  "framework": "Express",
+  "database": "PostgreSQL",
+  "architecture": "CQRS + Event Sourcing",
+  "startup_command": "docker-compose up --build",
+  "api_base_url": "http://localhost:8080",
+  "health_endpoint": "/health"
+}
